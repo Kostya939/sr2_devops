@@ -1,7 +1,7 @@
 from __future__ import annotations
 from datetime import date
-from .models import Student, RealPerformance, DesiredPerformance, StudentData
-from .data_savers import JSONSaver, XMLSaver, CSVSaver
+from models import Student, RealPerformance, DesiredPerformance, StudentData
+from src.data_savers import JSONSaver, XMLSaver, CSVSaver
 
 def create_sample_student() -> StudentData:
     student = Student(last_name="Ivanov", first_name="Ivan", patronymic="Ivanovich", group="IPD11", dob=date(2002, 5, 17), address="Kyiv")
