@@ -140,3 +140,4 @@ class StudentData:
         pn = self._student.patronymic.replace(" ", "_")
         grp = self._student.group.replace(" ", "_")
         return f"{ln}_{fn}_{pn}_{grp}_{job_number}"
+
