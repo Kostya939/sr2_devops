@@ -108,3 +108,4 @@ class XMLSaver(DataSaver):
         tree.write(path, encoding="utf-8", xml_declaration=True)
         return path
 
+
